@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "ページ全体をPDFで保存 (Full Page to PDF)",
+  "version": "1.0.0",
+  "description": "表示中のページ全体をスクロールしながらキャプチャし、1つのPDFファイルとして保存します。固定ヘッダーの一時非表示や重複領域の除去に対応。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "ページ全体をPDFで保存"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "offscreen",
+    "storage",
+    "notifications"
+  ],
+  "minimum_chrome_version": "116"
+}
